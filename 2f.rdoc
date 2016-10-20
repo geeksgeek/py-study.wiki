@@ -10,4 +10,5 @@ total = meal + meal * tip
 print("%.2f" % total)
 
 # 2f -> 소수 아래 두 자리 표현
+
 # 1f -> 소수 아래 한 자리 표현
